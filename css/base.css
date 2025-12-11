@@ -1,0 +1,76 @@
+/* --- Основні кольори --- */
+:root {
+  --dark-green: #1b4332;
+  --cream: #faf9f6;
+  --beige: #e8d8b8;
+  --mint: #95d5b2;
+  --terracotta: #e07a5f;
+  --graphite: #3d3d3d;
+  --base-font-size: 16px;
+}
+
+@font-face {
+  font-family: "Patriciana";
+  src: url("../fonts/Patriciana.ttf") format("truetype");
+}
+
+body {
+  margin: 0;
+  font-family: "Inter", sans-serif;
+  background-color: var(--cream);
+  color: var(--graphite);
+  font-size: var(--base-font-size);
+}
+
+/* Контейнер сторінки */
+.page-container {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+main {
+  flex: 1 0 auto;
+}
+
+footer {
+  flex-shrink: 0;
+}
+/* ===== Єдиний стиль для заголовків ===== */
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: "Patriciana", serif; /* основний шрифт */
+  color: var(--dark-green); /* базовий колір тексту */
+
+  line-height: 1.2; /* міжрядковий інтервал */
+  font-weight: 600; /* без жирності за замовчуванням */
+}
+
+h1 {
+  font-size: 3rem;
+}
+h2 {
+  font-size: 2.5rem;
+}
+h3 {
+  font-size: 2rem;
+}
+h4 {
+  font-size: 1.5rem;
+}
+h5 {
+  font-size: 1.25rem;
+}
+h6 {
+  font-size: 1rem;
+}
+p {
+  font-family: "Inter", sans-serif; /* базовий шрифт */
+  font-size: 1.3rem; /* базовий розмір тексту */
+  line-height: 1.6; /* міжрядковий інтервал */
+  margin: 20px 0; /* відступ знизу */
+}

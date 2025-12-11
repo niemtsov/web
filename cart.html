@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Кошик</title>
+    <link rel="stylesheet" href="css/style.css" />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Playfair+Display:wght@600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+  </head>
+
+  <body>
+    <div class="page-container">
+      <header>
+        <a href="index.html" class="logo">
+          <img src="images/logo_uk.png" alt="Логотип магазину нот" />
+        </a>
+
+        <div class="burger" id="burger">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+
+        <nav id="mainNav">
+          <a href="catalog.html">Ноти</a>
+          <div class="dropdown-wrapper">
+            <a class="dropdown-toggle">Збірки</a>
+            <div class="dropdown-menu">
+              <a href="collection.html?id=the_song_will_be_between_us"
+                >Пісня буде поміж нас</a
+              >
+              <a href="collection.html?id=the_song_will_be_between_us_two"
+                >Пісня буде поміж нас 2</a
+              >
+            </div>
+          </div>
+          <a href="about.html">Про мене</a>
+          <a href="cart.html">Кошик</a>
+        </nav>
+      </header>
+      <h2 class="cart-title">Кошик</h2>
+      <!-- Основний контейнер -->
+      <main class="cart-container">
+        <!-- Якщо кошик порожній -->
+        <div class="cart-empty" style="display: none">
+          <h3>Ваш кошик порожній</h3>
+          <a href="catalog.html" class="cta-button">Перейти до каталогу</a>
+        </div>
+
+        <!-- Список товарів у кошику -->
+        <div class="cart-items">
+          <!-- JS додасть сюди картки з localStorage -->
+        </div>
+
+        <!-- Блок підсумків -->
+        <aside class="cart-summary">
+          <h3>Підсумок</h3>
+
+          <div class="summary-line">
+            <span>Сума товарів:</span>
+            <span class="summary-subtotal">0 грн</span>
+          </div>
+
+          <div class="summary-line">
+            <span>Кількість товарів:</span>
+            <span class="summary-amount">0</span>
+          </div>
+
+          <hr />
+
+          <div class="summary-total-line">
+            <span>До оплати:</span>
+            <strong class="summary-total">0 грн</strong>
+          </div>
+
+          <button class="checkout-btn">Оформити замовлення</button>
+        </aside>
+
+        <!-- Модальне вікно для оформлення замовлення -->
+        <div id="checkoutModal" class="footer_modal">
+          <div class="footer_modal-content">
+            <button id="closeCheckoutModal" class="footer_modal-close">
+              &times;
+            </button>
+            <h3>Оформлення замовлення</h3>
+            <form id="checkoutForm" class="footer_form">
+              <!-- Поля для всіх замовлень -->
+              <label>
+                <input
+                  type="text"
+                  name="name"
+                  placeholder="Ім'я"
+                  required
+                  minlength="2"
+                  maxlength="50"
+                />
+              </label>
+
+              <label>
+                <input
+                  type="email"
+                  name="email"
+                  placeholder="Електронна пошта"
+                  required
+                />
+              </label>
+
+              <!-- Поля для друкованих збірок -->
+              <div class="physical-fields" style="display: none">
+                <label>
+                  <input
+                    type="text"
+                    name="fullName"
+                    placeholder="ПІБ"
+                    required
+                    minlength="2"
+                    maxlength="100"
+                  />
+                </label>
+
+                <label>
+                  <input
+                    type="tel"
+                    name="phone"
+                    placeholder="Номер телефону"
+                    pattern="[\+0-9]{7,15}"
+                  />
+                </label>
+
+                <label>
+                  <input
+                    type="text"
+                    name="city"
+                    placeholder="Місто"
+                    required
+                    minlength="2"
+                    maxlength="50"
+                  />
+                </label>
+
+                <label>
+                  <input
+                    type="text"
+                    name="npBranch"
+                    placeholder="Відділення Нової пошти"
+                    required
+                  />
+                </label>
+              </div>
+
+              <button type="submit">Підтвердити замовлення</button>
+            </form>
+          </div>
+        </div>
+      </main>
+
+      <footer class="footer">
+        <div class="footer_side footer_left">
+          <a href="https://www.instagram.com/nemtsov_piano/" target="_blank"
+            ><i class="fab fa-instagram"></i
+          ></a>
+          <a href="https://www.youtube.com/@nemtsov_piano" target="_blank"
+            ><i class="fab fa-youtube"></i
+          ></a>
+          <a href="https://t.me/alvad_n" target="_blank"
+            ><i class="fab fa-telegram"></i
+          ></a>
+        </div>
+
+        <!-- Центр: копірайт -->
+        <div class="footer_center">
+          © 2025 Олександр Нємцов. Всі права захищені.
+        </div>
+
+        <div class="footer_side footer_right">
+          <button id="contactBtn" class="footer_contact-btn">
+            Зворотній зв'язок
+          </button>
+        </div>
+
+        <!-- Модальне вікно -->
+        <div id="contactModal" class="footer_modal">
+          <div class="footer_modal-content">
+            <button id="closeModal" class="footer_modal-close">&times;</button>
+            <h3>Зворотній зв'язок</h3>
+
+            <form id="contactForm" class="footer_form">
+              <label>
+                <input
+                  id="contactName"
+                  type="text"
+                  name="name"
+                  placeholder="Ім'я"
+                  required
+                  minlength="2"
+                  maxlength="50"
+                />
+              </label>
+
+              <label>
+                <input
+                  id="contactEmail"
+                  type="email"
+                  name="email"
+                  placeholder="Електронна пошта"
+                  required
+                />
+              </label>
+
+              <label>
+                <textarea
+                  id="contactMessage"
+                  name="message"
+                  placeholder="Ваше повідомлення"
+                ></textarea>
+              </label>
+
+              <button type="submit">Надіслати</button>
+            </form>
+          </div>
+        </div>
+      </footer>
+
+      <script src="js/forms.js"></script>
+      <script src="js/cart.js"></script>
+      <script src="js/script.js"></script>
+    </div>
+  </body>
+</html>

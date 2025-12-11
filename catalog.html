@@ -1,0 +1,1039 @@
+<!DOCTYPE html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Каталог нот</title>
+    <link rel="stylesheet" href="css/style.css" />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Playfair+Display:wght@600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+
+  <body>
+    <div class="page-container">
+      <header>
+        <a href="index.html" class="logo">
+          <img src="images/logo_uk.png" alt="Логотип магазину нот" />
+        </a>
+
+        <div class="burger" id="burger">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+
+        <nav id="mainNav">
+          <a href="catalog.html">Ноти</a>
+          <div class="dropdown-wrapper">
+            <a class="dropdown-toggle">Збірки</a>
+            <div class="dropdown-menu">
+              <a href="collection.html?id=the_song_will_be_between_us"
+                >Пісня буде поміж нас</a
+              >
+              <a href="collection.html?id=the_song_will_be_between_us_two"
+                >Пісня буде поміж нас 2</a
+              >
+            </div>
+          </div>
+          <a href="about.html">Про мене</a>
+          <a href="cart.html">Кошик</a>
+        </nav>
+      </header>
+      <main>
+        <section class="catalog-filters">
+          <aside class="filters-sidebar">
+            <div class="filter-group">
+              <h4 class="filter-toggle">Автори та виконавці</h4>
+              <div class="filter-options">
+                <label
+                  ><input
+                    type="checkbox"
+                    name="author"
+                    value="adriano_celentano"
+                  />
+                  Адріано Челентано
+                </label>
+                <label
+                  ><input type="checkbox" name="author" value="gianni_bella" />
+                  Джані Белла
+                </label>
+                <label
+                  ><input type="checkbox" name="author" value="eugen_doga" />
+                  Євген Дога
+                </label>
+
+                <label
+                  ><input type="checkbox" name="author" value="joe_dassin" />
+                  Джо Дассен
+                </label>
+                <label
+                  ><input type="checkbox" name="author" value="jean_baudlot" />
+                  Жан Бодоль
+                </label>
+
+                <label
+                  ><input type="checkbox" name="author" value="toto_cutugno" />
+                  Тото Кутуньо
+                </label>
+                <label
+                  ><input
+                    type="checkbox"
+                    name="author"
+                    value="pasquale_losito"
+                  />
+                  Паскуале Лозито
+                </label>
+
+                <label
+                  ><input type="checkbox" name="author" value="okean_elzy" />
+                  Океан Ельзи
+                </label>
+                <label
+                  ><input
+                    type="checkbox"
+                    name="author"
+                    value="khrystyna_soloviy"
+                  />
+                  Христина Соловій
+                </label>
+                <label
+                  ><input
+                    type="checkbox"
+                    name="author"
+                    value="volodymyr_ivasiuk"
+                  />
+                  Володимир Івасюк
+                </label>
+                <label
+                  ><input type="checkbox" name="author" value="sofia_rotaru" />
+                  Софія Ротару
+                </label>
+                <label
+                  ><input type="checkbox" name="author" value="ihor_shamo" />
+                  Ігор Шамо
+                </label>
+                <label
+                  ><input type="checkbox" name="author" value="yuri_gulyayev" />
+                  Юрій Гуляєв
+                </label>
+                <label
+                  ><input
+                    type="checkbox"
+                    name="author"
+                    value="dmytro_hnatyuk"
+                  />
+                  Дмитро Гнатюк
+                </label>
+                <label
+                  ><input type="checkbox" name="author" value="5nizza" /> 5nizza
+                </label>
+                <label
+                  ><input type="checkbox" name="author" value="serhiy_babkin" />
+                  Сергій Бабкін
+                </label>
+                <label
+                  ><input
+                    type="checkbox"
+                    name="author"
+                    value="petro_solodukha"
+                  />
+                  Петро Солодуха
+                </label>
+                <label
+                  ><input type="checkbox" name="author" value="enej" /> Enej
+                </label>
+                <label
+                  ><input type="checkbox" name="author" value="shumei" /> Shumei
+                </label>
+                <label
+                  ><input type="checkbox" name="author" value="skryabin" />
+                  Скрябін
+                </label>
+                <label
+                  ><input
+                    type="checkbox"
+                    name="author"
+                    value="oleksandr_bilash"
+                  />
+                  Олександр Білаш
+                </label>
+                <label
+                  ><input
+                    type="checkbox"
+                    name="author"
+                    value="stepan_charnetsky"
+                  />
+                  Степан Чарнецький
+                </label>
+                <label
+                  ><input
+                    type="checkbox"
+                    name="author"
+                    value="andriy_hlyvniuk"
+                  />
+                  Андрій Хливнюк
+                </label>
+                <label
+                  ><input
+                    type="checkbox"
+                    name="author"
+                    value="kalush_orchestra"
+                  />
+                  Kalush Orchestra
+                </label>
+                <label
+                  ><input type="checkbox" name="author" value="tina_karol" />
+                  Тіна Кароль
+                </label>
+                <label
+                  ><input type="checkbox" name="author" value="dan_balan" /> Дан
+                  Балан
+                </label>
+                <label
+                  ><input
+                    type="checkbox"
+                    name="author"
+                    value="modest_tabachnikov"
+                  />
+                  Модест Табачников
+                </label>
+                <label
+                  ><input type="checkbox" name="author" value="leonid_utesov" />
+                  Леонід Утьосов
+                </label>
+                <label
+                  ><input type="checkbox" name="author" value="monatik" />
+                  Monatik
+                </label>
+                <label
+                  ><input
+                    type="checkbox"
+                    name="author"
+                    value="muslim_magomayev"
+                  />
+                  Муслім Магомаєв
+                </label>
+                <label
+                  ><input
+                    type="checkbox"
+                    name="author"
+                    value="nazariy_yaremchuk"
+                  />
+                  Назарій Яремчук
+                </label>
+                <label
+                  ><input type="checkbox" name="author" value="alan_menken" />
+                  Алан Менкен
+                </label>
+                <label
+                  ><input type="checkbox" name="author" value="pianoboy" />
+                  Pianoбой
+                </label>
+                <label
+                  ><input type="checkbox" name="author" value="viktor_pavlik" />
+                  Віктор Павлік
+                </label>
+                <label
+                  ><input type="checkbox" name="author" value="serhiy_lazo" />
+                  Сергій Лазо
+                </label>
+                <label
+                  ><input
+                    type="checkbox"
+                    name="author"
+                    value="oleksandr_ponomaryov"
+                  />
+                  Олександр Пономарьов
+                </label>
+                <label
+                  ><input
+                    type="checkbox"
+                    name="author"
+                    value="myroslav_skoryk"
+                  />
+                  Мирослав Скорик
+                </label>
+                <label
+                  ><input
+                    type="checkbox"
+                    name="author"
+                    value="lyubov_chaikovska"
+                  />
+                  Любов Чайковська
+                </label>
+                <label
+                  ><input
+                    type="checkbox"
+                    name="author"
+                    value="mykhailo_nekrasov"
+                  />
+                  Михайло Некрасов
+                </label>
+                <label
+                  ><input type="checkbox" name="author" value="barbara_pravi" />
+                  Barbara Pravi
+                </label>
+                <label
+                  ><input type="checkbox" name="author" value="igit" /> Igit
+                </label>
+                <label
+                  ><input type="checkbox" name="author" value="lili_poe" /> Lili
+                  Poe
+                </label>
+                <label
+                  ><input type="checkbox" name="author" value="bumboks" />
+                  Бумбокс
+                </label>
+                <label
+                  ><input
+                    type="checkbox"
+                    name="author"
+                    value="volodymyr_vermenych"
+                  />
+                  Володимир Верменич
+                </label>
+                <label
+                  ><input
+                    type="checkbox"
+                    name="author"
+                    value="arno_babajanyan"
+                  />
+                  Арно Бабаджанян
+                </label>
+                <label
+                  ><input
+                    type="checkbox"
+                    name="author"
+                    value="stepan_sabadash"
+                  />
+                  Степан Сабадаш
+                </label>
+                <label
+                  ><input type="checkbox" name="author" value="pavlo_dvorsky" />
+                  Павло Дворський
+                </label>
+                <label
+                  ><input
+                    type="checkbox"
+                    name="author"
+                    value="valentyn_strykalo"
+                  />
+                  Валентин Стрикало
+                </label>
+
+                <label
+                  ><input type="checkbox" name="author" value="iryna_bilyk" />
+                  Ірина Білик
+                </label>
+                <label
+                  ><input
+                    type="checkbox"
+                    name="author"
+                    value="pierre_delanoë"
+                  />
+                  П'єр Деланое
+                </label>
+              </div>
+            </div>
+          </aside>
+
+          <div class="catalog-base">
+            <div class="catalog-top-bar">
+              <div class="catalog-search">
+                <input type="text" placeholder="Пошук нот..." />
+              </div>
+
+              <div class="sort-authors">
+                <label>
+                  Сортувати ноти:
+                  <select id="author-sort">
+                    <option value="original">Старі</option>
+                    <option value="newest">Нові</option>
+                    <option value="alphabet">За алфавітом</option>
+                  </select>
+                </label>
+              </div>
+            </div>
+
+            <div class="catalog-items">
+              <div
+                class="sheet-card"
+                data-author="adriano_celentano|gianni_bella"
+                data-title="confessa adriano celentano адриано челентано конфесса конфеса адріано gianni bella"
+              >
+                <a href="sheet.html?id=confessa" class="sheet-link">
+                  <img src="images/celentano.jpg" alt="Адріано Челентано" />
+                  <h3>Cоnfesѕa</h3>
+                </a>
+
+                <div class="sheet-price">150 грн</div>
+              </div>
+
+              <div
+                class="sheet-card"
+                data-author="eugen_doga"
+                data-title="євген еуджен євгеній евгений дога доґа вальс мій ласкавий і та ніжний звір мой ласковый и нежный зверь"
+              >
+                <a
+                  href="sheet.html?id=my_sweet_and_tender_beast"
+                  class="sheet-link"
+                >
+                  <img src="images/doga.jpg" alt="Еуджен Доґа" />
+                  <h3>Вальс з к/ф «Мій ласкавий і ніжний звір»</h3>
+                </a>
+
+                <div class="sheet-price">150 грн</div>
+              </div>
+
+              <div
+                class="sheet-card"
+                data-author="joe_dassin|jean_baudlot|pierre_delanoë"
+                data-title="джо дассен joe dassin a À toi jean baudlot"
+              >
+                <a href="sheet.html?id=a_toi" class="sheet-link">
+                  <img src="images/joe_dassin.jpg" alt="Джо Дассен" />
+                  <h3>À toi</h3>
+                </a>
+                <div class="sheet-price">150 грн</div>
+              </div>
+
+              <div
+                class="sheet-card"
+                data-author="joe_dassin|toto_cutugno|pasquale_losito"
+                data-title="джо дассен joe dassin et si tu n'existais pas если б не было тебя в мире якщо б тебе не було тото кутуньо toto cutugno pasquale losito"
+              >
+                <a
+                  href="sheet.html?id=et_si_tu_n_existais_pas"
+                  class="sheet-link"
+                >
+                  <img src="images/joe_dassin_2.jpg" alt="Джо Дассен" />
+                  <h3>Et si tu n'existais pas</h3>
+                </a>
+                <div class="sheet-price">150 грн</div>
+              </div>
+
+              <div
+                class="sheet-card"
+                data-author="okean_elzy"
+                data-title="океан ельзи эльзы квіти мінних зон"
+              >
+                <a href="sheet.html?id=minefield_flowers" class="sheet-link">
+                  <img src="images/vakarchuk.jpeg" alt="Океан Ельзи" />
+                  <h3>Квіти мінних зон</h3>
+                </a>
+                <div class="sheet-price">150 грн</div>
+              </div>
+
+              <div
+                class="sheet-card"
+                data-author="khrystyna_soloviy"
+                data-title="христина соловій кристина соловий соловей тримай"
+              >
+                <a href="sheet.html?id=hold_on" class="sheet-link">
+                  <img src="images/soloviy.jpg" alt="Христина Соловій" />
+                  <h3>Тримай</h3>
+                </a>
+                <div class="sheet-price">150 грн</div>
+              </div>
+
+              <div
+                class="sheet-card"
+                data-author="okean_elzy"
+                data-title="океан ельзи эльзы обійми"
+              >
+                <a href="sheet.html?id=hug_me" class="sheet-link">
+                  <img src="images/vakarchuk_2.jpeg" alt="Океан Ельзи" />
+                  <h3>Обійми</h3>
+                </a>
+                <div class="sheet-price">150 грн</div>
+              </div>
+
+              <div
+                class="sheet-card"
+                data-author="volodymyr_ivasiuk|sofia_rotaru"
+                data-title="володимир івасюк владимир ивасюк софия софія ротару червона рута"
+              >
+                <a href="sheet.html?id=red_rue" class="sheet-link">
+                  <img src="images/ivasiuk.jpeg" alt="Володимир Івасюк" />
+                  <h3>Червона рута</h3>
+                </a>
+                <div class="sheet-price">150 грн</div>
+              </div>
+
+              <div
+                class="sheet-card"
+                data-author="ihor_shamo|yuri_gulyayev|dmytro_hnatyuk"
+                data-title="ігор игорь шамо як тебе не любити києве мій yuri gulyayev dmytro hnatyuk"
+              >
+                <a href="sheet.html?id=kyiv_of_mine" class="sheet-link">
+                  <img src="images/shamo.jpg" alt="Ігор Шамо" />
+                  <h3>Як тебе не любити, Києве мій!</h3>
+                </a>
+                <div class="sheet-price">150 грн</div>
+              </div>
+
+              <div
+                class="sheet-card"
+                data-author="5nizza|serhiy_babkin"
+                data-title="5nizza пятница п'ятниця сергей сергій бабкін бабкин андрей андрій запорожец запорожець я солдат"
+              >
+                <a href="sheet.html?id=solider" class="sheet-link">
+                  <img src="images/5nizza.png" alt="5nizza" />
+                  <h3>Сoлдат</h3>
+                </a>
+                <div class="sheet-price">150 грн</div>
+              </div>
+
+              <div
+                class="sheet-card"
+                data-author="petro_solodukha|enej|shumei"
+                data-title="петро солодуха шумей shumei біля тополі еней"
+              >
+                <a href="sheet.html?id=by_the_poplar" class="sheet-link">
+                  <img src="images/shumei.jpg" alt="Shumei" />
+                  <h3>Біля тополі</h3>
+                </a>
+                <div class="sheet-price">150 грн</div>
+              </div>
+
+              <div
+                class="sheet-card"
+                data-author="skryabin"
+                data-title="кузьма скрябін скрябин skryabin люди як кораблі"
+              >
+                <a
+                  href="sheet.html?id=people_are_like_ships"
+                  class="sheet-link"
+                >
+                  <img src="images/skriabin.jpg" alt="Кузьма Скрябін" />
+                  <h3>Люди, як кораблі</h3>
+                </a>
+                <div class="sheet-price">150 грн</div>
+              </div>
+
+              <div
+                class="sheet-card"
+                data-author="oleksandr_bilash|yuri_gulyayev|dmytro_hnatyuk"
+                data-title="олександр білаш александр билаш два кольори дмитро гнатюк юрій гуляєв"
+              >
+                <a href="sheet.html?id=two_colors" class="sheet-link">
+                  <img src="images/bilash.jpg" alt="Олександр Білаш" />
+                  <h3>Два кольори</h3>
+                </a>
+                <div class="sheet-price">150 грн</div>
+              </div>
+
+              <div
+                class="sheet-card"
+                data-author="stepan_charnetsky|andriy_hlyvniuk"
+                data-title="степан чарнецький ой у лузі червона калина"
+              >
+                <a
+                  href="sheet.html?id=oh_the_red_viburnum_in_the_meadow"
+                  class="sheet-link"
+                >
+                  <img src="images/charnetskyi.jpg" alt="Степан Чарнецький" />
+                  <h3>Ой, у лузі червона калина</h3>
+                </a>
+                <div class="sheet-price">150 грн</div>
+              </div>
+
+              <div
+                class="sheet-card"
+                data-author="kalush_orchestra"
+                data-title="калуш оркестра kalush orchestra stefania стефанія стефания"
+              >
+                <a href="sheet.html?id=stefania" class="sheet-link">
+                  <img src="images/kalush.jpg" alt="Kalush Orchestra" />
+                  <h3>Stefania</h3>
+                </a>
+                <div class="sheet-price">150 грн</div>
+              </div>
+
+              <div
+                class="sheet-card"
+                data-author="dan_balan|tina_karol"
+                data-title="дан балан тіна тина кароль домой додому"
+              >
+                <a href="sheet.html?id=home" class="sheet-link">
+                  <img src="images/dan_balan.jpg" alt="Dan Balan" />
+                  <h3>Додому</h3>
+                </a>
+                <div class="sheet-price">150 грн</div>
+              </div>
+
+              <div
+                class="sheet-card"
+                data-author="leonid_utesov|modest_tabachnikov"
+                data-title="леонід леонид утесов утёсов утьосов у чёрного черного моря край чорного modest tabachnikov"
+              >
+                <a href="sheet.html?id=by_the_black_sea" class="sheet-link">
+                  <img src="images/utiosov.jpg" alt="Леонід Утьосов" />
+                  <h3>Край Чорного моря</h3>
+                </a>
+                <div class="sheet-price">150 грн</div>
+              </div>
+
+              <div
+                class="sheet-card"
+                data-author="monatik"
+                data-title="монатік монатик monatik дмитро дмитрий сильно"
+              >
+                <a href="sheet.html?id=strongly" class="sheet-link">
+                  <img src="images/monatik.png" alt="Monatik" />
+                  <h3>Сильно</h3>
+                </a>
+                <div class="sheet-price">150 грн</div>
+              </div>
+
+              <div
+                class="sheet-card"
+                data-author="muslim_magomayev"
+                data-title="муслім муслим магомаєв магомаев синя вічність синяя вечность"
+              >
+                <a href="sheet.html?id=blue_eternity" class="sheet-link">
+                  <img src="images/magomajev.jpg" alt="Муслім Магомаєв" />
+                  <h3>Синя вічність</h3>
+                </a>
+                <div class="sheet-price">150 грн</div>
+              </div>
+
+              <div
+                class="sheet-card"
+                data-author="volodymyr_ivasiuk|nazariy_yaremchuk|sofia_rotaru"
+                data-title="володимир івасюк владимир ивасюк пісня буде поміж нас назарій яремчук софія ротару"
+              >
+                <a
+                  href="sheet.html?id=the_song_will_be_between_us"
+                  class="sheet-link"
+                >
+                  <img src="images/ivasiuk_2.jpg" alt="Володимир Івасюк" />
+                  <h3>Пісня буде поміж нас</h3>
+                </a>
+                <div class="sheet-price">150 грн</div>
+              </div>
+
+              <div
+                class="sheet-card"
+                data-author="alan_menken"
+                data-title="аладдін аладдин алан менкен alan menken a whole new world"
+              >
+                <a href="sheet.html?id=a_whole_new_world" class="sheet-link">
+                  <img src="images/menken.jpeg" alt="Алан Менкен" />
+                  <h3>A whole new world</h3>
+                </a>
+                <div class="sheet-price">150 грн</div>
+              </div>
+
+              <div
+                class="sheet-card"
+                data-author="skryabin|pianoboy"
+                data-title="скрябін скрябин кузьма піанобой пианобой pianoboy pianoбой шампанські очі"
+              >
+                <a href="sheet.html?id=champagne_eyes" class="sheet-link">
+                  <img src="images/pianoboy.jpg" alt="Pianoбой" />
+                  <h3>Шампанські очі</h3>
+                </a>
+                <div class="sheet-price">150 грн</div>
+              </div>
+
+              <div
+                class="sheet-card"
+                data-author="viktor_pavlik|serhiy_lazo"
+                data-title="віктор павлік виктор павлик ні обіцянок, ні пробачень сергій лазо"
+              >
+                <a
+                  href="sheet.html?id=no_promises_no_forgivness"
+                  class="sheet-link"
+                >
+                  <img src="images/pavlik.jpg" alt="Віктор Павлік" />
+                  <h3>Ні обіцянок, ні пробачень</h3>
+                </a>
+                <div class="sheet-price">150 грн</div>
+              </div>
+
+              <div
+                class="sheet-card"
+                data-author="oleksandr_ponomaryov"
+                data-title="олександр пономарьов александр пономарев пономарёв я люблю тільки тебе"
+              >
+                <a href="sheet.html?id=i_love_only_you" class="sheet-link">
+                  <img src="images/ponomaryov.jpg" alt="Олександр Пономарьов" />
+                  <h3>Я люблю тільки тебе</h3>
+                </a>
+                <div class="sheet-price">150 грн</div>
+              </div>
+
+              <div
+                class="sheet-card"
+                data-author="myroslav_skoryk|lyubov_chaikovska"
+                data-title="мирослав скорик намалюй мені ніч"
+              >
+                <a href="sheet.html?id=draw_me_a_night" class="sheet-link">
+                  <img src="images/skoryk.jpg" alt="Мирослав Скорик" />
+                  <h3>Намалюй мені ніч</h3>
+                </a>
+                <div class="sheet-price">150 грн</div>
+              </div>
+
+              <div
+                class="sheet-card"
+                data-author="okean_elzy"
+                data-title="океан ельзи эльзы мить"
+              >
+                <a href="sheet.html?id=moment" class="sheet-link">
+                  <img src="images/vakarchuk_3.jpeg" alt="Океан Ельзи" />
+                  <h3>Мить</h3>
+                </a>
+                <div class="sheet-price">150 грн</div>
+              </div>
+
+              <div
+                class="sheet-card"
+                data-author="tina_karol|mykhailo_nekrasov"
+                data-title="тіна кароль тина кароль ноченька ніченька"
+              >
+                <a href="sheet.html?id=the_little_night" class="sheet-link">
+                  <img src="images/tina_karol_.jpg" alt="Тіна Кароль" />
+                  <h3>Ніченька</h3>
+                </a>
+                <div class="sheet-price">150 грн</div>
+              </div>
+
+              <div
+                class="sheet-card"
+                data-author="barbara_pravi|igit|lili_poe"
+                data-title="barbara pravi барбара праві барабара прави voila Voilà"
+              >
+                <a href="sheet.html?id=voila" class="sheet-link">
+                  <img src="images/pravi.jpg" alt="Барбара Праві" />
+                  <h3>Voilà</h3>
+                </a>
+                <div class="sheet-price">150 грн</div>
+              </div>
+
+              <div
+                class="sheet-card"
+                data-author="bumboks|andriy_hlyvniuk"
+                data-title="бумбокс вахтёрам вахтерам вахтьорам"
+              >
+                <a href="sheet.html?id=to_the_watchmen" class="sheet-link">
+                  <img src="images/hlyvniuk.jpg" alt="Бумбокс" />
+                  <h3>Вахтерам</h3>
+                </a>
+                <div class="sheet-price">150 грн</div>
+              </div>
+
+              <div
+                class="sheet-card"
+                data-author="volodymyr_vermenych|dmytro_hnatyuk"
+                data-title="володимир верменич чорнобривці дмитро гнатюк"
+              >
+                <a href="sheet.html?id=chornobryvtsi" class="sheet-link">
+                  <img src="images/vermenych.png" alt="Володимир Верменич" />
+                  <h3>Чорнобривці</h3>
+                </a>
+                <div class="sheet-price">150 грн</div>
+              </div>
+
+              <div
+                class="sheet-card"
+                data-author="arno_babajanyan|muslim_magomayev"
+                data-title="арно бабаджанян ноктюрн муслім магомаєв муслим магомаев"
+              >
+                <a href="sheet.html?id=nocturne" class="sheet-link">
+                  <img src="images/babajanyan.jpg" alt="Арно Бабаджанян" />
+                  <h3>Ноктюрн</h3>
+                </a>
+                <div class="sheet-price">150 грн</div>
+              </div>
+
+              <div
+                class="sheet-card"
+                data-author="okean_elzy"
+                data-title="океан ельзи эльзы на лінії вогню"
+              >
+                <a href="sheet.html?id=in_the_line_of_fire" class="sheet-link">
+                  <img src="images/vakarchuk_4.jpeg" alt="Океан Ельзи" />
+                  <h3>На лінії вогню</h3>
+                </a>
+                <div class="sheet-price">150 грн</div>
+              </div>
+
+              <div
+                class="sheet-card"
+                data-author="okean_elzy"
+                data-title="океан ельзи эльзы незалежність"
+              >
+                <a href="sheet.html?id=independence" class="sheet-link">
+                  <img src="images/vakarchuk_5.jpeg" alt="Океан Ельзи" />
+                  <h3>Незалежність</h3>
+                </a>
+                <div class="sheet-price">150 грн</div>
+              </div>
+
+              <div
+                class="sheet-card"
+                data-author="okean_elzy"
+                data-title="океан ельзи эльзы не питай"
+              >
+                <a href="sheet.html?id=dont_ask" class="sheet-link">
+                  <img src="images/vakarchuk_6.jpeg" alt="Океан Ельзи" />
+                  <h3>Не питай</h3>
+                </a>
+                <div class="sheet-price">150 грн</div>
+              </div>
+
+              <div
+                class="sheet-card"
+                data-author="stepan_sabadash|dmytro_hnatyuk"
+                data-title="степан сабадаш марічка дмитро гнатюк"
+              >
+                <a href="sheet.html?id=marichka" class="sheet-link">
+                  <img src="images/sabadash.jpg" alt="Степан Сабадаш" />
+                  <h3>Марічка</h3>
+                </a>
+                <div class="sheet-price">150 грн</div>
+              </div>
+
+              <div
+                class="sheet-card"
+                data-author="okean_elzy"
+                data-title="океан ельзи эльзы без тебе"
+              >
+                <a href="sheet.html?id=without_you" class="sheet-link">
+                  <img src="images/vakarchuk_7.jpeg" alt="Океан Ельзи" />
+                  <h3>Без тебе</h3>
+                </a>
+                <div class="sheet-price">150 грн</div>
+              </div>
+
+              <div
+                class="sheet-card"
+                data-author="pavlo_dvorsky|nazariy_yaremchuk"
+                data-title="павло дворський назарій назарий яремчук стожари"
+              >
+                <a href="sheet.html?id=stozhary" class="sheet-link">
+                  <img src="images/yaremchuk.jpg" alt="Назарій Яремчук" />
+                  <h3>Стожари</h3>
+                </a>
+                <div class="sheet-price">150 грн</div>
+              </div>
+
+              <div
+                class="sheet-card"
+                data-author="valentyn_strykalo"
+                data-title="валентин стрыкало стрикало юрий юрій каплан дешёвые дешевые драмы дешеві драми"
+              >
+                <a href="sheet.html?id=cheap_dramas" class="sheet-link">
+                  <img src="images/kaplan.jpg" alt="Валентин Стрикало" />
+                  <h3>Дешеві драми</h3>
+                </a>
+                <div class="sheet-price">150 грн</div>
+              </div>
+
+              <div
+                class="sheet-card"
+                data-author="valentyn_strykalo"
+                data-title="валентин стрыкало стрикало юрий юрій каплан так гріє"
+              >
+                <a href="sheet.html?id=so_warm" class="sheet-link">
+                  <img src="images/kaplan_2.jpg" alt="Валентин Стрикало" />
+                  <h3>Так гріє</h3>
+                </a>
+                <div class="sheet-price">150 грн</div>
+              </div>
+
+              <div
+                class="sheet-card"
+                data-author="valentyn_strykalo"
+                data-title="валентин стрыкало стрикало юрий юрій каплан рустем"
+              >
+                <a href="sheet.html?id=rustem" class="sheet-link">
+                  <img src="images/kaplan_3.jpg" alt="Валентин Стрикало" />
+                  <h3>Рустем</h3>
+                </a>
+                <div class="sheet-price">150 грн</div>
+              </div>
+
+              <div
+                class="sheet-card"
+                data-author="valentyn_strykalo"
+                data-title="валентин стрыкало стрикало юрий юрій каплан сережа серёжа серьожа"
+              >
+                <a href="sheet.html?id=seryozha" class="sheet-link">
+                  <img src="images/kaplan_4.jpg" alt="Валентин Стрикало" />
+                  <h3>Серьожа</h3>
+                </a>
+                <div class="sheet-price">150 грн</div>
+              </div>
+
+              <div
+                class="sheet-card"
+                data-author="valentyn_strykalo"
+                data-title="валентин стрыкало стрикало юрий юрій каплан бувайте"
+              >
+                <a href="sheet.html?id=bye" class="sheet-link">
+                  <img src="images/kaplan_5.jpg" alt="Валентин Стрикало" />
+                  <h3>Бувайте</h3>
+                </a>
+                <div class="sheet-price">150 грн</div>
+              </div>
+
+              <div
+                class="sheet-card"
+                data-author="valentyn_strykalo"
+                data-title="валентин стрыкало стрикало юрий юрій каплан фанк"
+              >
+                <a href="sheet.html?id=funk" class="sheet-link">
+                  <img src="images/kaplan_6.jpg" alt="Валентин Стрикало" />
+                  <h3>Фанк</h3>
+                </a>
+                <div class="sheet-price">150 грн</div>
+              </div>
+
+              <div
+                class="sheet-card"
+                data-author="valentyn_strykalo"
+                data-title="валентин стрыкало стрикало юрий юрій каплан гори палай"
+              >
+                <a href="sheet.html?id=burn" class="sheet-link">
+                  <img src="images/kaplan_7.jpg" alt="Валентин Стрикало" />
+                  <h3>Палай</h3>
+                </a>
+                <div class="sheet-price">150 грн</div>
+              </div>
+
+              <div
+                class="sheet-card"
+                data-author="valentyn_strykalo"
+                data-title="валентин стрыкало стрикало юрий юрій каплан кайен каєн кайєн"
+              >
+                <a href="sheet.html?id=cayenne" class="sheet-link">
+                  <img src="images/kaplan_8.jpg" alt="Валентин Стрикало" />
+                  <h3>Кайен</h3>
+                </a>
+                <div class="sheet-price">150 грн</div>
+              </div>
+
+              <div
+                class="sheet-card"
+                data-author="valentyn_strykalo"
+                data-title="валентин стрыкало стрикало юрий юрій каплан якщо буде сніг если будет снег"
+              >
+                <a
+                  href="sheet.html?id=if_there_will_be_snow"
+                  class="sheet-link"
+                >
+                  <img src="images/kaplan_9.jpg" alt="Валентин Стрикало" />
+                  <h3>Якщо буде сніг</h3>
+                </a>
+                <div class="sheet-price">150 грн</div>
+              </div>
+
+              <div
+                class="sheet-card"
+                data-author="valentyn_strykalo"
+                data-title="валентин стрыкало стрикало юрий юрій каплан наше літо лето"
+              >
+                <a href="sheet.html?id=our_summer" class="sheet-link">
+                  <img src="images/kaplan_10.jpg" alt="Валентин Стрикало" />
+                  <h3>Наше літо</h3>
+                </a>
+                <div class="sheet-price">150 грн</div>
+              </div>
+
+              <div
+                class="sheet-card"
+                data-author="iryna_bilyk"
+                data-title="ірина білик ирина билык снег сніг"
+              >
+                <a href="sheet.html?id=snow" class="sheet-link">
+                  <img src="images/bilyk.jpg" alt="Ірина Білик" />
+                  <h3>Сніг</h3>
+                </a>
+                <div class="sheet-price">150 грн</div>
+              </div>
+            </div>
+          </div>
+        </section>
+      </main>
+      <footer class="footer">
+        <div class="footer_side footer_left">
+          <a href="https://www.instagram.com/nemtsov_piano/" target="_blank"
+            ><i class="fab fa-instagram"></i
+          ></a>
+          <a href="https://www.youtube.com/@nemtsov_piano" target="_blank"
+            ><i class="fab fa-youtube"></i
+          ></a>
+          <a href="https://t.me/alvad_n" target="_blank"
+            ><i class="fab fa-telegram"></i
+          ></a>
+        </div>
+
+        <!-- Центр: копірайт -->
+        <div class="footer_center">
+          © 2025 Олександр Нємцов. Всі права захищені.
+        </div>
+
+        <div class="footer_side footer_right">
+          <button id="contactBtn" class="footer_contact-btn">
+            Зворотній зв'язок
+          </button>
+        </div>
+
+        <!-- Модальне вікно -->
+        <div id="contactModal" class="footer_modal">
+          <div class="footer_modal-content">
+            <button id="closeModal" class="footer_modal-close">&times;</button>
+            <h3>Зворотній зв'язок</h3>
+
+            <form id="contactForm" class="footer_form">
+              <label>
+                <input
+                  id="contactName"
+                  type="text"
+                  name="name"
+                  placeholder="Ім'я"
+                  required
+                  minlength="2"
+                  maxlength="50"
+                />
+              </label>
+
+              <label>
+                <input
+                  id="contactEmail"
+                  type="email"
+                  name="email"
+                  placeholder="Електронна пошта"
+                  required
+                />
+              </label>
+
+              <label>
+                <textarea
+                  id="contactMessage"
+                  name="message"
+                  placeholder="Ваше повідомлення"
+                ></textarea>
+              </label>
+
+              <button type="submit">Надіслати</button>
+            </form>
+          </div>
+        </div>
+      </footer>
+
+      <script src="js/script.js" defer></script>
+      <script src="js/forms.js" defer></script>
+      <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+      />
+    </div>
+  </body>
+</html>

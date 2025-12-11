@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Про мене</title>
+    <link rel="stylesheet" href="css/style.css" />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Playfair+Display:wght@600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+  </head>
+
+  <body>
+    <div class="page-container">
+      <header>
+        <a href="index.html" class="logo">
+          <img src="images/logo_uk.png" alt="Логотип магазину нот" />
+        </a>
+
+        <div class="burger" id="burger">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+
+        <nav id="mainNav">
+          <a href="catalog.html">Ноти</a>
+          <div class="dropdown-wrapper">
+            <a class="dropdown-toggle">Збірки</a>
+            <div class="dropdown-menu">
+              <a href="collection.html?id=the_song_will_be_between_us"
+                >Пісня буде поміж нас</a
+              >
+              <a href="collection.html?id=the_song_will_be_between_us_two"
+                >Пісня буде поміж нас 2</a
+              >
+            </div>
+          </div>
+          <a href="about.html">Про мене</a>
+          <a href="cart.html">Кошик</a>
+        </nav>
+      </header>
+
+      <div class="collection-page">
+        <!-- БЛОК 1: Прев'ю на темно-зеленому фоні -->
+        <section class="collection-block darkgreen">
+          <div class="block-content">
+            <div class="block-image">
+              <img src="images/about_1.jpg" alt="Олександр Нємцов" />
+            </div>
+
+            <div class="block-text">
+              <h2>Олександр Нємцов</h2>
+              <p>
+                Я піаніст, аранжувальник та композитор з музичним досвідом понад
+                12 років. Можу відтворити будь-яку мелодію на клавішах
+                фортепіано.
+              </p>
+            </div>
+            <div class="intro-contacts-wrapper">
+              <div class="intro-contacts">
+                <a
+                  href="https://www.youtube.com/@nemtsov_piano"
+                  target="_blank"
+                  class="contact-icon youtube"
+                  title="YouTube"
+                >
+                  <i class="fab fa-youtube"></i>
+                </a>
+                <a
+                  href="https://t.me/alvad_n"
+                  target="_blank"
+                  class="contact-icon telegram"
+                  title="Telegram"
+                >
+                  <i class="fab fa-telegram"></i>
+                </a>
+                <a
+                  href="https://www.instagram.com/nemtsov_piano/"
+                  target="_blank"
+                  class="contact-icon instagram"
+                  title="Instagram"
+                >
+                  <i class="fab fa-instagram"></i>
+                </a>
+                <span class="contact-icon email" title="Email">
+                  <i class="fas fa-envelope"></i>
+                </span>
+              </div>
+              <!-- Блок з email, спочатку прихований -->
+              <div class="email-reveal" style="display: none">
+                <input
+                  type="text"
+                  readonly
+                  value="alvad.n.com@gmail.com"
+                  id="emailInput"
+                />
+                <button id="copyEmailBtn">Скопіювати</button>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- БЛОК 2: Білий фон — фото справа, текст зліва -->
+        <section class="collection-block white">
+          <div class="block-content reverse">
+            <div class="block-image">
+              <img src="images/about_2.jpg" alt="Фото" />
+            </div>
+
+            <div class="block-text">
+              <h2>Репертуар</h2>
+
+              <p>
+                У своєму репертуарі маю понад 5 годин яскравої та різнопланової
+                музики. Значну частину моєї програми займає українська пісенна
+                творчість: від класиків нашої естради
+                <a href="https://youtu.be/uQqXVluAFrg" class="artist-link"
+                  >Володимира Івасюка</a
+                >,
+                <a href="https://youtu.be/J0lVB5Uam0Y" class="artist-link"
+                  >Назарія Яремчука</a
+                >,
+                <a href="https://youtu.be/n4TTcU5464k" class="artist-link"
+                  >Мирослава Скорика</a
+                >,
+                <a href="https://youtu.be/N2a2CwDv37M" class="artist-link"
+                  >Дмитра Гнатюка</a
+                >,
+                <a href="https://youtu.be/xjU4CL-UHKo" class="artist-link"
+                  >Ігоря Шамо</a
+                >,
+                <a href="https://youtu.be/UQ5E9ndbrKg" class="artist-link"
+                  >Олександра Білаша</a
+                >
+                та інших до видатних співаків сучасності
+                <a href="https://youtu.be/rWQbUgSVDZw" class="artist-link"
+                  >Дмитра Монатіка</a
+                >,
+                <a href="https://youtu.be/Qme462Pdy3o" class="artist-link"
+                  >Нікіти Алєксєєва</a
+                >,
+                <a href="https://youtu.be/luhnmQAXdDI" class="artist-link"
+                  >Ірини Білик</a
+                >,
+                <a href="https://youtu.be/oXu2yJkqCUM" class="artist-link"
+                  >Тіни Кароль</a
+                >,
+                <a href="https://youtu.be/uswaQb4ftyQ" class="artist-link"
+                  >Христини Соловій</a
+                >
+                та інших і відомих українських гуртів
+                <a href="https://youtu.be/WeV5XR1QIlg" class="artist-link"
+                  >Океан Ельзи</a
+                >,
+                <a href="https://youtu.be/dgKleOygWlQ" class="artist-link"
+                  >Скрябін</a
+                >,
+                <a href="https://youtu.be/nfco4CSOZGA" class="artist-link"
+                  >Бумбокс</a
+                >,
+                <a href="https://youtu.be/4fIsEA909Sw" class="artist-link"
+                  >5nizza</a
+                >,
+                <a href="https://youtu.be/K_0iXzOgCdw" class="artist-link"
+                  >Pianoбой</a
+                >
+                та інших. Також серед моїх каверів є французька
+                <a href="https://youtu.be/MC4uOZMWRGI" class="artist-link"
+                  >Джо Дассен</a
+                >,
+                <a href="https://youtu.be/4eG2O9ISfFA" class="artist-link"
+                  >Шарль Азнавур</a
+                >,
+                <a href="https://youtu.be/avxYhNOWybo" class="artist-link"
+                  >Мішель Легран</a
+                >
+                та італійська
+                <a href="https://youtu.be/g5HwB55Pqno" class="artist-link"
+                  >Адріано Челентано</a
+                >,
+                <a href="https://youtu.be/X5Pp5pRc97o" class="artist-link"
+                  >Måneskin</a
+                >, а також англомовна музика зі всього світу
+                <a href="https://youtu.be/v9NCpNdmyRk" class="artist-link"
+                  >Сем Сміт</a
+                >,
+                <a href="https://youtu.be/LYFTPpp2Rbc" class="artist-link"
+                  >Ед Ширан</a
+                >,
+                <a href="https://youtu.be/5NNH6CvR7Yk" class="artist-link"
+                  >Біллі Айліш</a
+                >,
+                <a href="https://youtu.be/bWDOC5BpqA0" class="artist-link"
+                  >Том Оделл</a
+                >,
+                <a href="https://youtu.be/49pIk-39XLE" class="artist-link"
+                  >Бруно Марс</a
+                >
+                та інші. Усі фортепіанні аранжування можна переглянути на моєму
+                <a
+                  href="https://youtube.com/@nemtsov_piano?si=T3TNYUVxx7YEwx1k"
+                  class="artist-link"
+                  >youtube-каналі</a
+                >.
+              </p>
+            </div>
+          </div>
+        </section>
+
+        <!-- БЛОК 3: Темно-зелений фон — фото зліва, текст справа -->
+        <section class="collection-block darkgreen">
+          <div class="block-content">
+            <div class="block-image">
+              <img src="images/about_3.jpg" alt="Фото" />
+            </div>
+
+            <div class="block-text">
+              <h2>Творча діяльність</h2>
+              <p>
+                Протягом останніх декількох років я виступаю просто неба, тому
+                маю навички взаємодії зі слухачами. Щоб розповсюджувати
+                фортепіанну культуру, встановлюю вуличні інструменти, де кожен
+                може спробувати себе у ролі музиканта: open piano вже з'явилися
+                у Дніпрі та Одесі. Також створюю збірки нот з фортепіанними
+                аранжуваннями українських творів «Пісня буде поміж нас», наразі
+                виданий перший та другий том.
+              </p>
+              <p>
+                Серед моїх аранжувань є багато сучасної української музики,
+                деякі з них відзначали виконавці цих пісень: Alekseev, Kola,
+                Іван Дорн. А з композицією «From U to Z» я отримав фінансовий
+                грант від Дмитра Монатіка в рамках його ініціативи «Art During
+                The War In Ukraine». Також я співпрацював з Євгеном Філатовим,
+                солістом гурту «The Maneken», та Євгеном Синельниковим, відомим
+                телеведучим, у створенні проєкту «Як звучить Україна».
+              </p>
+            </div>
+          </div>
+        </section>
+      </div>
+      <footer class="footer">
+        <!-- Лівий блок: соц. мережі -->
+        <div class="footer_side footer_left">
+          <a href="https://www.instagram.com/nemtsov_piano/" target="_blank"
+            ><i class="fab fa-instagram"></i
+          ></a>
+          <a href="https://www.youtube.com/@nemtsov_piano" target="_blank"
+            ><i class="fab fa-youtube"></i
+          ></a>
+          <a href="https://t.me/alvad_n" target="_blank"
+            ><i class="fab fa-telegram"></i
+          ></a>
+        </div>
+
+        <!-- Центр: копірайт -->
+        <div class="footer_center">
+          © 2025 Олександр Нємцов. Всі права захищені.
+        </div>
+
+        <!-- Правий блок: кнопка зворотного зв'язку -->
+        <div class="footer_side footer_right">
+          <button id="contactBtn" class="footer_contact-btn">
+            Зворотній зв'язок
+          </button>
+        </div>
+
+        <!-- Модальне вікно -->
+        <div id="contactModal" class="footer_modal">
+          <div class="footer_modal-content">
+            <button id="closeModal" class="footer_modal-close">&times;</button>
+            <h3>Зворотній зв'язок</h3>
+
+            <form id="contactForm" class="footer_form">
+              <label>
+                <input
+                  id="contactName"
+                  type="text"
+                  name="name"
+                  placeholder="Ім'я"
+                  required
+                  minlength="2"
+                  maxlength="50"
+                />
+              </label>
+
+              <label>
+                <input
+                  id="contactEmail"
+                  type="email"
+                  name="email"
+                  placeholder="Електронна пошта"
+                  required
+                />
+              </label>
+
+              <label>
+                <textarea
+                  id="contactMessage"
+                  name="message"
+                  placeholder="Ваше повідомлення"
+                ></textarea>
+              </label>
+
+              <button type="submit">Надіслати</button>
+            </form>
+          </div>
+        </div>
+      </footer>
+      <script src="js/script.js"></script>
+      <script src="js/forms.js" defer></script>
+      <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+      />
+    </div>
+  </body>
+</html>
